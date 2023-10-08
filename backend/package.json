@@ -4,9 +4,9 @@
   "description": "agroTech website",
   "main": "index.js",
   "scripts": {
-    "start": "node ./build/index.js",
-    "dev": "nodemon ./server/index.js --exec babel-node -e js",
-    "build": "babel -d ./build ./server"
+    "start": "node init && node ./build/index.js",
+    "dev": "node init && nodemon ./server/index.js --exec babel-node -e js",
+    "build": "node init && babel -d ./build ./server"
   },
   "author": "Abdul, Aditya, Arshad",
   "license": "ISC",
